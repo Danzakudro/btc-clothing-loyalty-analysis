@@ -23,13 +23,22 @@ The analysis uses the provided sales and product data:
 - **Product_Details:** product attributes including category, segment, style and list price.
 
 The case study notes that `Product_Details` is denormalized with category, segment, style and list price; `Product_Hierarchy` and `Product_Pricing` are reference tables and are not required for the assigned Set D tasks.
-
 **Join:** `Product_Sales.prod_id = Product_Details.product_id`
 
 **Definitions used in the case study:**
 - Revenue = quantity × actual selling price.
 - Member = `Product_Sales.member = 't'`.
 - Basket size = total quantity (`SUM(qty)`) per transaction.
+## 📁 Source Files
+
+| Folder | Description |
+|---|---|
+| `Case_Study/` | Original business case study PDF |
+| `Dataset/` | Original CSV datasets used for analysis |
+| `SQL/` | SQL queries and business analysis |
+| `PowerBI/` | Power BI dashboard report |
+| `Dashboard_Screenshots/` | Dashboard visual previews |
+| `Results/` | SQL query output |
 
 ## Tools & Skills
 - MySQL / SQL
@@ -102,6 +111,11 @@ btc-clothing-loyalty-analysis/
 - SQL queries: `SQL/BTC_Clothing_GitHub.sql`
 - Power BI report: see `PowerBI/` if included.
 - Screenshots and output files: see respective folders.
+ ## 📂 Dataset Files
+- `Product_Sales.csv` – Transaction-level sales data.
+- `Product_Details.csv` – Product details and category information.
+- `Product_Hierarchy.csv` – Product hierarchy reference data.
+- `Product_pricing.csv` – Product pricing reference data.
 
 ## Conclusion
 This project applies SQL-based analysis to loyalty and transaction data to examine customer-group revenue contribution, purchasing patterns, category performance and discount utilization. The results can inform loyalty and promotion decisions when interpreted alongside verified outputs and dashboard visuals.
