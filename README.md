@@ -73,19 +73,23 @@ The case study specifies three dashboard themes. Document only dashboards and vi
 2. **Member Behavior Deep-Dive:** category-level behavioral comparison.
 3. **Loyalty Trends & Distribution:** revenue distribution and composition.
 
-### Dashboard screenshots
-Add screenshots in `Dashboard_Screenshots/` and embed them here after capture, for example:
+### Dashboard Screenshots
 
-```md
-![Loyalty Overview](Dashboard_Screenshots/loyalty_overview.png)
-```
+#### Loyalty Overview
+![Loyalty Overview](Dashboard_Screenshots/Screenshot%202026-12-01%20225502.png)
+
+#### Member Behavior Analysis
+![Member Behavior Analysis](Dashboard_Screenshots/Screenshot%202026-12-01%20225526.png)
+
+#### Loyalty Trends
+![Loyalty Trends](Dashboard_Screenshots/Screenshot%202026-12-01%20225541.png)
 
 ## Repository Structure
 ```text
 btc-clothing-loyalty-analysis/
 ├── README.md
 ├── SQL/
-│   └── BTC_Clothing_GitHub.sql
+│   └── BTC_Clothing.sql
 ├── PowerBI/
 │   └── [Power BI report file, if included]
 ├── Dashboard_Screenshots/
