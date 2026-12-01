@@ -1,0 +1,67 @@
+Task 1 Output:
+Member          Total_Revenue
+Non-Member	512469
+Member	        776984
+
+Task 2 Output:
+
+Output return 1143 rows
+
+
+Task 3 Output:
+
+Total_Revenue | Member_Revenue | Member_Revenue_Pct
+1289453 	776984	          60.26
+
+
+Task 4 Output:
+
+Category_Name | Member_Revenue | Category_Rank
+Mens	         434205	            1
+Womens   	 342779	            2
+
+
+Task 5 Output:
+
+Member  |    Avg_Discount_Pct | Discount_Rank
+Non-Member	12.20	         1
+Member	        12.04	         2
+
+
+Task 6 Output:
+
+Member    |   Avg_Qty_Per_Transaction
+Non-Member	18.14
+Member	        18.02
+
+Task 7 Output:
+
+Category_Name | Member_Revenue
+Mens	         434205
+
+Task 8 Output:
+
+Category_Name | Member_Revenue | Running_Total
+Mens	         434205  	  434205
+Womens	         342779	          776984
+
+
+Task 9 Output:
+
+Category_Name | Non_Member_Revenue | Revenue_Rank | Pct_Contribution
+Mens	            279915	          1	       54.62
+Womens	            232554	          2	       45.38
+
+
+Task 10 Output:
+
+Category_Name |   Member   | Discounted_Txn_Pct
+Mens	         Non-Member	96.83
+Mens	          Member        96.65
+Womens	         Non-Member	96.86
+Womens	          Member	96.51
+
+
+
+
+
